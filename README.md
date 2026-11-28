@@ -1,3 +1,8 @@
+> [!WARNING]
+> **已正式归档（Archived 2026-11-29 · Read-Only）**：`niko-studio/` 兄弟产品线已停止开发演进并保留为只读历史参考；全部长篇写作产品研发与发布收敛至唯一主干 [`QMAI/`（Niko Buddy）](https://github.com/Smith-106/niko-buddy)。详情见 [ARCHIVED.md](./ARCHIVED.md)。
+
+---
+
 # Niko Studio
 
 > **Version**: 11.0.4 (Platform Edition)
